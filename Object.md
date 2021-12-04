@@ -6,8 +6,8 @@ Let we have a Person class.Then each person in the domain is a object of the cla
 
 ### Example Code of Objects
 
-
-
+```#include <iostream>
+using namespace std;
 class Person {
    public:
       int id;//data member (also instance variable)
@@ -21,3 +21,6 @@ int main() {
     cout<<p1.name<<endl;
     return 0;
 }
+```
+
+ 
