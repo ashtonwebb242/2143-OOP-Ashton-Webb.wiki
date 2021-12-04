@@ -6,7 +6,7 @@ if a programmer wanted to make three instances of Car, maybe a BMW, a Ferrari, a
 ### Example Code for a Class:
 
 
-class Car
+``class Car
 {
     public:
         string model;
@@ -41,4 +41,5 @@ int main()
     
 
 }
+``
 
